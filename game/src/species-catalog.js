@@ -1,0 +1,43 @@
+// The 36 catchable species. shape drives fish-art.js; spots/times/weather gate bites.
+// rarity: 0 common .. 4 legendary. fight: stamina+speed. value: coins per kg.
+export const SPECIES = [
+  { id:'minnow', name:'Silver Minnow', shape:'slim', body:'#c9d6df', belly:'#f2f7fa', fin:'#8fb3c7', stripe:'#7fa6bd', minKg:.05, maxKg:.3, value:8, rarity:0, fight:.35, spots:[0,1,2], times:['dawn','day','dusk'], lure:'worm' },
+  { id:'perch', name:'Striped Perch', shape:'perch', body:'#7fae5a', belly:'#e8e4b8', fin:'#d98a3d', stripe:'#33512e', minKg:.2, maxKg:1.4, value:14, rarity:0, fight:.6, spots:[0,1,2,3], times:['day','dusk'], lure:'worm' },
+  { id:'sunfish', name:'Amber Sunfish', shape:'round', body:'#e0a83e', belly:'#f7d774', fin:'#c96a2e', stripe:'#8a5a1e', minKg:.15, maxKg:.9, value:16, rarity:0, fight:.5, spots:[0,1], times:['day'], lure:'worm' },
+  { id:'trout', name:'Rainbow Trout', shape:'trout', body:'#7d9b8a', belly:'#f0d9c8', fin:'#5d7d6a', stripe:'#d97b8f', minKg:.4, maxKg:3.2, value:26, rarity:1, fight:1.0, spots:[1,2,4], times:['dawn','day'], lure:'fly' },
+  { id:'bass', name:'Largemouth Bass', shape:'bass', body:'#5d7d3a', belly:'#dfe3b0', fin:'#435c28', stripe:'#2e421e', minKg:.5, maxKg:4.5, value:24, rarity:1, fight:1.1, spots:[0,2,3], times:['dawn','dusk'], lure:'spinner' },
+  { id:'catfish', name:'Whisker Catfish', shape:'catfish', body:'#5a6270', belly:'#c8ccd2', fin:'#454c58', stripe:'#3a4048', minKg:.8, maxKg:7, value:20, rarity:1, fight:1.2, spots:[0,3,5], times:['dusk','night'], lure:'worm' },
+  { id:'pike', name:'Northern Pike', shape:'pike', body:'#6a7d4a', belly:'#e3e6c0', fin:'#b85c38', stripe:'#d8dc9a', minKg:1, maxKg:8, value:30, rarity:2, fight:1.5, spots:[2,3,4], times:['dawn','day'], lure:'spinner' },
+  { id:'carp', name:'Golden Carp', shape:'carp', body:'#c99a3d', belly:'#f0d98a', fin:'#a87a28', stripe:'#8a6420', minKg:1, maxKg:9, value:22, rarity:1, fight:1.3, spots:[0,1,3], times:['day','dusk'], lure:'worm' },
+  { id:'koi', name:'Ember Koi', shape:'carp', body:'#e8e2d4', belly:'#ffffff', fin:'#d95f38', stripe:'#d95f38', minKg:.6, maxKg:4, value:70, rarity:3, fight:1.2, spots:[1,4], times:['dawn','dusk'], lure:'fly' },
+  { id:'salmon', name:'King Salmon', shape:'trout', body:'#8a9aa8', belly:'#e8eef2', fin:'#5d6d7a', stripe:'#c96a7a', minKg:2, maxKg:14, value:42, rarity:2, fight:1.9, spots:[4,5,6], times:['dawn','day'], lure:'spinner' },
+  { id:'sturgeon', name:'River Sturgeon', shape:'shark', body:'#6d7268', belly:'#d8d8c8', fin:'#555a50', stripe:'#c9c9a8', minKg:4, maxKg:32, value:48, rarity:3, fight:2.2, spots:[3,5,7], times:['night','dusk'], lure:'worm' },
+  { id:'eel', name:'Midnight Eel', shape:'eel', body:'#3a4a52', belly:'#7a8a90', fin:'#2c383e', stripe:'#9ad0c0', minKg:.5, maxKg:3.5, value:38, rarity:2, fight:1.4, spots:[3,5], times:['night'], lure:'worm' },
+  { id:'mackerel', name:'Blue Mackerel', shape:'slim', body:'#3d6d9e', belly:'#e8f0f5', fin:'#2c5278', stripe:'#1e3a56', minKg:.3, maxKg:1.6, value:20, rarity:0, fight:.8, spots:[5,6], times:['day','dusk'], lure:'spinner' },
+  { id:'snapper', name:'Crimson Snapper', shape:'perch', body:'#c94a4a', belly:'#f2c8b8', fin:'#a83838', stripe:'#e88a7a', minKg:.6, maxKg:5, value:40, rarity:1, fight:1.3, spots:[5,6], times:['day'], lure:'jig' },
+  { id:'grouper', name:'Reef Grouper', shape:'bass', body:'#7a5a48', belly:'#d8c0a8', fin:'#5d4436', stripe:'#e8d8b8', minKg:2, maxKg:18, value:44, rarity:2, fight:2.0, spots:[6,7], times:['day','dusk'], lure:'jig' },
+  { id:'tuna', name:'Yellowfin Tuna', shape:'tuna', body:'#2e5d8a', belly:'#eef4f8', fin:'#e8c33d', stripe:'#7ab0d8', minKg:5, maxKg:45, value:52, rarity:3, fight:2.6, spots:[6,7], times:['dawn','day'], lure:'spinner' },
+  { id:'marlin', name:'Sail Marlin', shape:'marlin', body:'#2a4a7d', belly:'#dfeaf2', fin:'#3d7ab0', stripe:'#9ac8e8', minKg:15, maxKg:90, value:80, rarity:4, fight:3.2, spots:[7], times:['day','dusk'], lure:'spinner' },
+  { id:'ray', name:'Spotted Ray', shape:'ray', body:'#7a6a58', belly:'#e8e0d0', fin:'#635646', stripe:'#f0e8d8', minKg:3, maxKg:25, value:46, rarity:3, fight:2.1, spots:[5,6,7], times:['dusk','night'], lure:'jig' },
+  { id:'shark', name:'Dusk Shark', shape:'shark', body:'#6d7d88', belly:'#eef2f4', fin:'#55656e', stripe:'#48565e', minKg:8, maxKg:60, value:66, rarity:3, fight:2.9, spots:[6,7], times:['dusk','night'], lure:'jig' },
+  { id:'ghost', name:'Ghost Koi', shape:'carp', body:'#dfe8ec', belly:'#ffffff', fin:'#a8c8d8', stripe:'#bfe0ea', minKg:.8, maxKg:5, value:120, rarity:4, fight:1.6, spots:[4], times:['night'], lure:'fly' },
+  { id:'char', name:'Arctic Char', shape:'trout', body:'#5d7a8a', belly:'#f0b8a0', fin:'#c96a4a', stripe:'#f2e2d0', minKg:.5, maxKg:4, value:36, rarity:2, fight:1.3, spots:[4,6], times:['dawn','day'], lure:'fly' },
+  { id:'walleye', name:'Glass Walleye', shape:'perch', body:'#8a8a5a', belly:'#e8e8c8', fin:'#6d6d42', stripe:'#5a5a36', minKg:.6, maxKg:5.5, value:34, rarity:2, fight:1.4, spots:[2,3,4], times:['dusk','night'], lure:'jig' },
+  { id:'muskie', name:'Muskellunge', shape:'pike', body:'#7d8a5a', belly:'#e8ead0', fin:'#a85c38', stripe:'#4a5a34', minKg:3, maxKg:16, value:58, rarity:3, fight:2.3, spots:[3,4], times:['dawn','dusk'], lure:'spinner' },
+  { id:'crappie', name:'Speckled Crappie', shape:'round', body:'#9aa88a', belly:'#eef0dc', fin:'#7d8a6d', stripe:'#3d4a34', minKg:.2, maxKg:1.2, value:18, rarity:0, fight:.55, spots:[0,2], times:['dawn','dusk'], lure:'jig' },
+  { id:'bluegill', name:'Bluegill', shape:'round', body:'#5a7d9e', belly:'#e8c86a', fin:'#d98a3d', stripe:'#2e4a63', minKg:.1, maxKg:.7, value:15, rarity:0, fight:.45, spots:[0,1], times:['day'], lure:'worm' },
+  { id:'grayling', name:'Sail Grayling', shape:'trout', body:'#7a8aa8', belly:'#e8ecf2', fin:'#9a6ab0', stripe:'#c8a8d8', minKg:.3, maxKg:1.8, value:32, rarity:2, fight:1.0, spots:[4,2], times:['dawn','day'], lure:'fly' },
+  { id:'barracuda', name:'Reef Barracuda', shape:'pike', body:'#8a9aa2', belly:'#eef2f2', fin:'#c9a83d', stripe:'#3d4a50', minKg:1.5, maxKg:12, value:50, rarity:2, fight:2.0, spots:[5,6,7], times:['day'], lure:'spinner' },
+  { id:'mahi', name:'Mahi-Mahi', shape:'tuna', body:'#3da86a', belly:'#e8f0a0', fin:'#2a7ab0', stripe:'#f0d84a', minKg:2, maxKg:16, value:56, rarity:3, fight:2.4, spots:[6,7], times:['day'], lure:'spinner' },
+  { id:'halibut', name:'Deep Halibut', shape:'ray', body:'#6d6250', belly:'#e8e2d4', fin:'#57503e', stripe:'#a89a80', minKg:4, maxKg:40, value:54, rarity:3, fight:2.2, spots:[6,7], times:['day','night'], lure:'jig' },
+  { id:'lantern', name:'Lanternfish', shape:'round', body:'#2e3a52', belly:'#8ad8e8', fin:'#3d5a7a', stripe:'#aef0ff', minKg:.1, maxKg:.6, value:90, rarity:3, fight:.7, spots:[5,7], times:['night'], lure:'jig' },
+  { id:'golden', name:'Golden Tench', shape:'carp', body:'#d8b04a', belly:'#f7e39a', fin:'#b08a2e', stripe:'#8a6a1e', minKg:.8, maxKg:5, value:85, rarity:3, fight:1.4, spots:[1,3], times:['dawn'], lure:'worm' },
+  { id:'thorn', name:'Thornback', shape:'bass', body:'#5a4a6d', belly:'#c8bcd8', fin:'#453858', stripe:'#9a8ab0', minKg:1, maxKg:7, value:47, rarity:2, fight:1.7, spots:[3,5], times:['dusk','night'], lure:'jig' },
+  { id:'coral', name:'Coral Trout', shape:'trout', body:'#d96a4a', belly:'#f7d8b8', fin:'#b04a32', stripe:'#7ab0e8', minKg:.8, maxKg:6, value:62, rarity:3, fight:1.8, spots:[6], times:['day'], lure:'jig' },
+  { id:'storm', name:'Storm Leviathan', shape:'marlin', body:'#26364e', belly:'#9ab8cc', fin:'#e8c33d', stripe:'#aef0ff', minKg:25, maxKg:140, value:140, rarity:4, fight:3.8, spots:[7], times:['night','dusk'], lure:'jig' },
+  { id:'moon', name:'Moonfish', shape:'round', body:'#c8d4e2', belly:'#ffffff', fin:'#8aa8c4', stripe:'#eef4fa', minKg:.4, maxKg:2.5, value:95, rarity:4, fight:1.1, spots:[4,5], times:['night'], lure:'fly' },
+  { id:'ember', name:'Ember Bass', shape:'bass', body:'#8a3d2e', belly:'#f0b88a', fin:'#d96a38', stripe:'#f7d774', minKg:.7, maxKg:6, value:68, rarity:3, fight:1.9, spots:[2,4], times:['dusk'], lure:'spinner' },
+];
+export const RARITY_NAMES = ['Common', 'Uncommon', 'Rare', 'Epic', 'Legendary'];
+export const RARITY_COLORS = ['#b8c4cc', '#7fd08a', '#5ab0e8', '#c88ae8', '#ffd24a'];
+export function speciesById(id) { return SPECIES.find(s => s.id === id); }
